@@ -1,0 +1,29 @@
+# Dependencies
+node_modules/
+python_modules/
+
+# Environment
+.venv/
+venv/
+.env
+
+# Build output
+dist/
+.motia/
+
+# Documentation
+AI-SUPPORT-HUB-GUIDE.md
+
+# Test files
+test-groq.js
+test-groq-chat.js
+
+# Editor and system files
+.mermaid/
+*.pyc
+.DS_Store
+*.log
+
+# Local development
+.idea/
+.vscode/
